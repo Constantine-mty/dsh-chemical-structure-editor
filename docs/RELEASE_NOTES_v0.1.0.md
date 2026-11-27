@@ -19,7 +19,7 @@
 
 **验证**
 
-- `node test/core.test.mjs` 18 项、`node test/client.test.mjs` 30 项、`node test/bundle.test.mjs` 10 项全部通过。
+- `node test/core.test.mjs` 18 项、`node test/client.test.mjs` 30 项、`node test/bundle.test.mjs` 11 项全部通过。
 - 45 个示例分子均通过键长与原子拥挤度校验。
 
 **已知限制**
@@ -46,7 +46,7 @@
 
 **Verification**
 
-- `node test/core.test.mjs` 18, `node test/client.test.mjs` 30 and `node test/bundle.test.mjs` 10 checks pass.
+- `node test/core.test.mjs` 18, `node test/client.test.mjs` 30 and `node test/bundle.test.mjs` 11 checks pass.
 - All 45 example molecules pass bond-length and crowding checks.
 
 **Known limitations**
