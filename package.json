@@ -4,6 +4,17 @@
   "private": true,
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Constantine-mty/dsh-chemical-structure-editor.git"
+  },
+  "homepage": "https://github.com/Constantine-mty/dsh-chemical-structure-editor#readme",
+  "bugs": {
+    "url": "https://github.com/Constantine-mty/dsh-chemical-structure-editor/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
   "description": "Chemical structure editor: a left-rail panel for drawing small molecules, importing SMILES or molfiles, and exporting structures for the agent.",
   "exports": {
     ".": "./index.js",
