@@ -87,6 +87,16 @@ test('the package declares the MIT license', () => {
   assert.ok(read('README.en.md').includes('[LICENSE](LICENSE)'));
 });
 
+test('the changelog carries the v0.1.0 release notes', () => {
+  assert.ok(exists('CHANGELOG.md'));
+  assert.ok(manifest.files.includes('CHANGELOG.md'));
+  const notes = read('CHANGELOG.md');
+  assert.ok(notes.includes('## v0.1.0'));
+  assert.ok(notes.includes('### 中文'));
+  assert.ok(notes.includes('### English'));
+  assert.ok(notes.includes('MIT'));
+});
+
 test('icon is a small valid svg', () => {
   const icon = read('icon.svg').trim();
   assert.ok(icon.startsWith('<svg'));
