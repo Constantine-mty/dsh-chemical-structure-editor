@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Chemical structure editor",
+    "description": "A left-rail panel for drawing small molecules: place atoms, drag bonds, stamp rings, edit charges, and build a drawing from a SMILES string right above the canvas (V2000 molfiles are accepted too). Shows formula, molecular weight, exact mass, rings, rotatable bonds and hydrogen-bond counts, and warns about valence problems; exports SMILES, molfile and SVG, and copies a prompt that describes the structure for the chat. A 45-molecule library covers common molecules, drugs and natural products. Everything runs locally in the page; the structure reaches the model only when you paste the prompt. Stereochemistry is dropped on import (the editor warns you) and reactions are not modelled; bridged ring systems may be drawn approximately.",
+    "detail": "docs/DETAIL.md"
+  }
+}

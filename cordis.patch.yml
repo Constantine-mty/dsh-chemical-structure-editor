@@ -1,0 +1,4 @@
+# dsh-chemical-structure-editor: one left-rail entry that opens the structure editor.
+- insert:
+    - id: chemical-structure-editor
+      name: dsh-chemical-structure-editor
