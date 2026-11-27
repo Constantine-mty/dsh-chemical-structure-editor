@@ -3,6 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "type": "module",
+  "license": "MIT",
   "description": "Chemical structure editor: a left-rail panel for drawing small molecules, importing SMILES or molfiles, and exporting structures for the agent.",
   "exports": {
     ".": "./index.js",
@@ -18,7 +19,8 @@
     "docs",
     "icon.svg",
     "README.md",
-    "README.en.md"
+    "README.en.md",
+    "LICENSE"
   ],
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },

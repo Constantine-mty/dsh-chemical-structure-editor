@@ -55,3 +55,7 @@ node test/bundle.test.mjs  # 包清单、图标、详情页资源
 ```
 
 源码结构：`src/core/*.mjs` 是纯函数式化学核心，可单独测试；`src/client/*.js` 会被内联成 Web 页面加载的单个 Client 模块。
+
+## 许可证
+
+MIT，见 [LICENSE](LICENSE)。

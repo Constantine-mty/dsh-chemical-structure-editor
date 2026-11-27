@@ -77,6 +77,16 @@ test('locales carry display metadata and a detail document', () => {
   }
 });
 
+test('the package declares the MIT license', () => {
+  assert.equal(manifest.license, 'MIT');
+  assert.ok(manifest.files.includes('LICENSE'));
+  const license = read('LICENSE');
+  assert.ok(license.includes('MIT License'));
+  assert.ok(license.includes('Copyright (c) 2026'));
+  assert.ok(read('README.md').includes('[LICENSE](LICENSE)'));
+  assert.ok(read('README.en.md').includes('[LICENSE](LICENSE)'));
+});
+
 test('icon is a small valid svg', () => {
   const icon = read('icon.svg').trim();
   assert.ok(icon.startsWith('<svg'));

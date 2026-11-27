@@ -55,3 +55,7 @@ node test/bundle.test.mjs  # package manifest, icon, detail resources
 ```
 
 Source layout: `src/core/*.mjs` is plain, testable chemistry; `src/client/*.js` is inlined into the single Client module the Web page loads.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
